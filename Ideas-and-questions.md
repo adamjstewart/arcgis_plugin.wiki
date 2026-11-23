@@ -1,7 +1,7 @@
 _This page is a collection of ideas and questions to be implemented or explored, categorized by relevance.\
 Implemented points are marked with "DONE"._
 
-> #### Relevance levels:
+> ### Relevance levels:
 > Level 1: minimum viable product (MVP)\
 > Level 2: stretch goal\
 > Level 3: future work
@@ -13,27 +13,28 @@ Implemented points are marked with "DONE"._
 > 4. should have minimum installation and update steps
 
 # System
+### General
 1. (L1) research existing plug-ins that work for both QGIS and ArcGIS - how do they do it? \
 e.g. good testing, installation 
 
-###  Frontend-backend communication:
+###  Frontend-backend communication
 > 1. (L1) error messages from backend to frontend - how does it work? same for both software? 
 > 2. (L?) transferring metadata (i.e. how to store CRS)?
 
-### Distribution and installation:
+### Distribution and installation
 > 1. (L1) ensure no automatic version updates
 > 2. (L1) ideally distribution through official marketplaces
 > 3. (L1) how to make installation the easiest, no coding?
 
-> #### GitHub/file organization:
+> #### GitHub/file organization
 > > 1. ~~git submodules~~
 > > 2. (L1) subfolders? separate backends?
 
-### Testing Criteria:
+### Testing Criteria
 > 1. (L1) two frontends support the same functionality
 > 2. (L1) (front end reliability - how?)
 
-### Decided by Team:
+### Decided by Team
 > 1. Target Tools:
 > > 1. using models (L1): implement semantic segmentation as proof of concept.
 > > 2. training models (L3)
